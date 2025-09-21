@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|solutionrelative:widgetsapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\responses\\forecastdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\responses\\forecastdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\responses\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\responses\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\responses\\weatherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\responses\\weatherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\responses\\weather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\responses\\weather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\responses\\forecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\responses\\forecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\weatherapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\weatherapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\interfaces\\iweatherapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\interfaces\\iweatherapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\AppData\\Local\\Temp\\tmpCDAF.tmp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|solutionrelative:widgetsapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp.weatherapi\\widgetsapp.weatherapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{25A08E34-0BD0-46FB-83E2-C9C58B32B728}|WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj|solutionrelative:widgetsapp.weatherapi\\widgetsapp.weatherapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|solutionrelative:widgetsapp\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|solutionrelative:widgetsapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_3\\hw_3_net\\widgetsapp\\widgetsapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{138F33C6-F725-4EE9-A239-44670DC46502}|WidgetsApp\\WidgetsApp.csproj|solutionrelative:widgetsapp\\widgetsapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ForecastData.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\ForecastData.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\Responses\\ForecastData.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\ForecastData.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\Responses\\ForecastData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T10:34:50.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Forecast.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\Forecast.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\Responses\\Forecast.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\Forecast.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\Responses\\Forecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:12:46.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WidgetsApp\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WidgetsApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwB0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T10:13:44.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherAPIService.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\WeatherAPIService.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\WeatherAPIService.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\WeatherAPIService.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\WeatherAPIService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:44:24.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Temperature.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\Temperature.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\Responses\\Temperature.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\Temperature.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\Responses\\Temperature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:46:56.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IWeatherAPIService.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Interfaces\\IWeatherAPIService.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\Interfaces\\IWeatherAPIService.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Interfaces\\IWeatherAPIService.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\Interfaces\\IWeatherAPIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:46:57.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherData.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\WeatherData.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\Responses\\WeatherData.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\WeatherData.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\Responses\\WeatherData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:46:54.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Weather.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\Weather.cs",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\Responses\\Weather.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\Responses\\Weather.cs",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\Responses\\Weather.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:46:55.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WidgetsApp.WeatherAPI.csproj",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj",
+              "RelativeDocumentMoniker": "WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj",
+              "RelativeToolTip": "WidgetsApp.WeatherAPI\\WidgetsApp.WeatherAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-19T11:55:50.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "tmpCDAF.tmp.cs",
+              "DocumentMoniker": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpCDAF.tmp.cs",
+              "ToolTip": "C:\\Users\\user\\AppData\\Local\\Temp\\tmpCDAF.tmp.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAlwDUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T17:11:56.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WidgetsApp\\MainWindow.xaml",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\MainWindow.xaml",
+              "RelativeToolTip": "WidgetsApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T08:17:49.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "config.json",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\config.json",
+              "RelativeDocumentMoniker": "WidgetsApp\\config.json",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\config.json",
+              "RelativeToolTip": "WidgetsApp\\config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T08:47:33.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WidgetsApp\\AssemblyInfo.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "WidgetsApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:47:31.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WidgetsApp.csproj",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\WidgetsApp.csproj",
+              "RelativeDocumentMoniker": "WidgetsApp\\WidgetsApp.csproj",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_3\\HW_3_NET\\WidgetsApp\\WidgetsApp.csproj",
+              "RelativeToolTip": "WidgetsApp\\WidgetsApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-19T11:59:42.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

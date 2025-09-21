@@ -1,0 +1,1 @@
+﻿public record ForecastData(List<ForecastItem> List);
